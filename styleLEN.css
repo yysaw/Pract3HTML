@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1e293b;
+}
+
+.topbar {
+    text-align: center;
+    padding: 20px;
+    background: #0f172a;
+    color: white;
+}
+
+.product-hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    gap: 30px;
+}
+
+.product-hero img {
+    width: 280px;
+    border-radius: 12px;
+}
+
+.product-info {
+    max-width: 380px;
+}
+
+.product-info p {
+    margin: 10px 0;
+}
+
+.price {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 20px;
+    color: #0ea5e9;
+}
+
+.buy-btn {
+    margin-top: 10px;
+    background: #0ea5e9;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+}
+
+.buy-btn:hover {
+    background: #0284c7;
+}
+
+.features, .advantages, .warranty {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.features ul {
+    list-style: none;
+    padding: 0;
+}
+
+.features li {
+    margin: 6px 0;
+}
+
+.advantages {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.adv-card {
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);    
+}
+
+.warranty {
+    background: #e0f2fe;
+    margin: 15px;
+    border-radius: 12px;
+}
+
+.back {
+    text-align: center;
+    margin: 25px;
+}
+
+.back a {
+    text-decoration: none;
+    color: #0ea5e9;
+}
